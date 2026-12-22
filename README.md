@@ -24,4 +24,8 @@ Na seção de projetos, cada link **Código** leva ao repositório correspondent
 **1. Apresentação e projetos selecionados**
 
 ![Apresentação e projetos selecionados](docs/fluxo/1.png)
+
+**2. Visualização em tela de celular**
+
+<img src="docs/fluxo/2.png" width="390" alt="Visualização em tela de celular">
 <!-- /fluxo -->
