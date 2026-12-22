@@ -15,3 +15,13 @@ Page content stays in the document. Styles and bundled images are served from as
 ## Verification
 
 Open the page through the local server and check the layout at desktop and mobile widths.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Na seção de projetos, cada link **Código** leva ao repositório correspondente. O atalho do cabeçalho abre o perfil no GitHub.
+
+**1. Apresentação e projetos selecionados**
+
+![Apresentação e projetos selecionados](docs/fluxo/1.png)
+<!-- /fluxo -->
